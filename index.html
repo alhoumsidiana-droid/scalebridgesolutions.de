@@ -91,7 +91,16 @@ document.addEventListener('DOMContentLoaded', function () {
   const meetingButton = document.getElementById('open-meeting-chat');
   const launcher = document.getElementById('chat-toggle');
   const panel = document.getElementById('chat-panel');
-  if(meetingButton && launcher && panel) meetingButton.addEventListener('click', function(){if(panel.hidden)launcher.click();setTimeout(()=>panel.querySelector('.chat-extra button:nth-child(2)')?.click(),0)});
+  function openMeetingRequest() {
+    if (!launcher || !panel) return;
+    if (panel.hidden) launcher.click();
+    const meetingAction = Array.from(panel.querySelectorAll('.chat-extra button')).find(b => b.textContent.trim() === 'Request a Meeting');
+    if (meetingAction) meetingAction.click();
+  }
+  if(meetingButton) meetingButton.addEventListener('click', openMeetingRequest);
+  if(new URLSearchParams(window.location.search).get('consultation') === 'technology') {
+    openMeetingRequest();
+  }
   if (button && launcher && panel) button.addEventListener('click', function () {
     if (panel.hidden) launcher.click();
     else panel.querySelector('.chat-form input')?.focus();
