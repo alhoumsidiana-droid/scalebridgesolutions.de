@@ -303,3 +303,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #d6
 .experience-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.72rem;font-weight:700;color:#d5e1ed}
 .experience-foot i{display:inline-block;width:7px;height:7px;background:#7bd4aa;border-radius:50%;margin-right:6px}
 @media(max-width:680px){.panel-experience-visual{min-height:230px;padding:21px 17px;gap:16px}.experience-center{width:98px;height:98px;border-radius:23px}.experience-center strong{font-size:1.9rem}.experience-node{font-size:.7rem}.experience-node-icon{width:42px;height:42px}.experience-scene{gap:6px}.experience-kicker{font-size:.6rem}.experience-foot{font-size:.67rem}}
+
+/* Compact corporate footer */
+footer.footer{background:#102b46!important;color:#dbe5ef!important;padding:28px 0 84px!important;border-top:3px solid #c5a269!important}
+footer.footer>.container{padding-top:0!important;padding-bottom:0!important}
+footer.footer .brand{color:#fff!important;gap:12px;margin:0!important}
+footer.footer .brand img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:8px;padding:3px}
+footer.footer strong{color:#e6c991!important}
+footer.footer a:not(.brand){color:#e4edf5!important;text-decoration:none!important}
+footer.footer a:not(.brand):hover{text-decoration:underline!important}
+footer.footer .container>div[style*="grid"]{margin:18px 0!important;gap:18px!important;font-size:13px!important;line-height:1.75!important}
+footer.footer .container>p:last-child{color:#b9c9d8!important;font-size:11px!important}
+@media(max-width:680px){footer.footer{padding-top:22px!important;padding-bottom:76px!important}footer.footer .container>div[style*="grid"]{grid-template-columns:1fr!important;gap:14px!important;margin:16px 0!important}footer.footer .brand{font-size:15px!important}footer.footer .container>p{margin-block:8px}}
