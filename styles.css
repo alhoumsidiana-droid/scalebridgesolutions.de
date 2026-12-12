@@ -315,3 +315,26 @@ footer.footer a:not(.brand):hover{text-decoration:underline!important}
 footer.footer .container>div[style*="grid"]{margin:18px 0!important;gap:18px!important;font-size:13px!important;line-height:1.75!important}
 footer.footer .container>p:last-child{color:#b9c9d8!important;font-size:11px!important}
 @media(max-width:680px){footer.footer{padding-top:22px!important;padding-bottom:76px!important}footer.footer .container>div[style*="grid"]{grid-template-columns:1fr!important;gap:14px!important;margin:16px 0!important}footer.footer .brand{font-size:15px!important}footer.footer .container>p{margin-block:8px}}
+
+/* Mobile compact layout — preserve desktop */
+@media(max-width:680px){
+main .section,main .intro,main .industries-section,main .home-page-teaser{padding-block:36px!important}
+main .section-heading,main .section-heading.compact{margin-bottom:20px!important}
+main .section h2{font-size:clamp(24px,6.8vw,32px)!important;line-height:1.22!important}
+main .section .eyebrow{font-size:11px;letter-spacing:.11em;margin-bottom:8px}
+main .section p{line-height:1.65}
+main .card-grid,main .process-grid{gap:12px}
+main .card,main .process-card{padding:18px!important}
+main .process-card span{margin-bottom:10px}
+main .teaser-layout{gap:18px}
+main .teaser-stat{min-height:0;padding:24px!important;border-radius:20px}
+main .teaser-stat strong{font-size:3.3rem}
+main .teaser-stat a{margin-top:12px}
+main .industries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+main .industries span{border-radius:12px;padding:10px 8px;text-align:center;font-size:13px;line-height:1.35}
+main .industries span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#b89a5c;margin-inline-end:7px;vertical-align:middle}
+main .pilot-section,main .contact-section{padding-block:36px!important}
+#chat-widget:not(.is-open) #chat-toggle{width:48px!important;height:48px!important;min-height:48px!important;padding:0!important;border-radius:50%!important;font-size:21px!important;justify-content:center!important}
+#chat-widget:not(.is-open) #chat-toggle span{display:none!important}
+#chat-widget:not(.is-open){right:12px!important;bottom:max(12px,env(safe-area-inset-bottom))!important}
+}
