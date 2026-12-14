@@ -334,7 +334,17 @@ main .industries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:
 main .industries span{border-radius:12px;padding:10px 8px;text-align:center;font-size:13px;line-height:1.35}
 main .industries span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#b89a5c;margin-inline-end:7px;vertical-align:middle}
 main .pilot-section,main .contact-section{padding-block:36px!important}
-#chat-widget:not(.is-open) #chat-toggle{width:48px!important;height:48px!important;min-height:48px!important;padding:0!important;border-radius:50%!important;font-size:21px!important;justify-content:center!important}
-#chat-widget:not(.is-open) #chat-toggle span{display:none!important}
+
+
 #chat-widget:not(.is-open){right:12px!important;bottom:max(12px,env(safe-area-inset-bottom))!important}
 }
+
+/* Unified mobile editorial layout — December 2026 */
+@media(max-width:680px){
+main .section,main .intro,main .pilot-section,main .contact-section,main .industries-section{padding-block:42px!important}
+main .section-heading{margin-bottom:20px!important}main .section-heading>p:not(.eyebrow){margin-bottom:0;font-size:1rem;line-height:1.6}
+main .card-grid,main .process-grid{gap:12px!important}main .card,main .process-card{padding:18px!important;border-radius:16px!important;min-height:0!important}main .card h3,main .process-card h3{font-size:1.12rem!important;line-height:1.35;margin:8px 0!important}main .card p,main .process-card p{font-size:.95rem!important;line-height:1.6!important;margin-bottom:0!important}main .card .icon-wrap{width:44px;height:44px;margin-bottom:10px!important}main .process-card{border-top:0!important;border-inline-start:3px solid #c5a269!important;display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:12px;align-items:start}main .process-card>span{grid-row:1 / 3;margin:3px 0!important}main .process-card h3{margin-top:0!important}main .process-card p{grid-column:2}
+main .pilot-grid{gap:22px!important}main .pilot-card{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important}main .pilot-card>div{padding:14px!important;margin:0!important;border:1px solid rgba(255,255,255,.15)!important;border-radius:14px!important;background:rgba(255,255,255,.055)!important;min-width:0}main .pilot-card>div span{font-size:.69rem!important;letter-spacing:.06em}main .pilot-card>div strong{font-size:.92rem!important;line-height:1.4;overflow-wrap:anywhere}main .pilot-section h2,main .contact-card h2{font-size:clamp(25px,7vw,34px)!important;line-height:1.2!important}main .pilot-section p,main .contact-card p{font-size:1rem!important;line-height:1.65!important}main .contact-card{padding:24px!important;gap:20px!important;border-radius:22px!important}main .contact-actions{gap:12px!important;min-width:0}main .contact-actions .email-link{font-size:.94rem!important;overflow-wrap:anywhere}main .contact-actions .button,main .pilot-section .button{min-height:44px!important;padding:11px 20px!important;font-size:.95rem!important}main .contact-actions>span{font-size:.85rem!important;line-height:1.5}main .teaser-layout{gap:20px!important}main .subpage-cta{padding-block:46px!important}main .subpage-hero{padding-bottom:44px!important}main .subpage-hero+.section{padding-top:42px!important}main h2{overflow-wrap:break-word}html[dir=rtl] main .eyebrow{letter-spacing:0!important}
+#chat-widget:not(.is-open) #chat-toggle.chat-launcher{width:auto!important;height:44px!important;min-height:44px!important;padding:0 14px!important;border-radius:999px!important;gap:7px!important;font-size:15px!important;direction:ltr!important}#chat-widget:not(.is-open) #chat-toggle.chat-launcher span{display:inline!important;visibility:visible!important;font-size:13px!important;white-space:nowrap!important}
+}
+@media(max-width:340px){main .pilot-card{grid-template-columns:1fr!important}}
