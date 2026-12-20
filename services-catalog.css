@@ -92,3 +92,6 @@ html[dir=rtl] .sb-arrow{transform:rotate(180deg)}
 }
 @media(max-width:340px){.sb-overview-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sb-overview-card{transition:none}}
+
+/* Preserve readable language switch on the dark navigation bar. */
+html body .site-header .nav-actions>a[lang]{color:#e5cc98!important;-webkit-text-fill-color:#e5cc98!important;text-decoration:none!important}
